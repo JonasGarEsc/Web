@@ -18,3 +18,9 @@ con `git switch -c nombre-del-cambio`.
 
 Fusiona la rama en `main` con `git merge`,
 publica con `git push` y borra la rama.
+
+## Pull requests
+
+Envía tu rama con `git push -u origin rama`,
+abre una pull request en GitHub y pide una
+revisión. Se fusiona cuando está aprobada.

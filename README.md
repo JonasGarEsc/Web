@@ -2,7 +2,8 @@
 
 ## Clonar la web
 
-Registra tu clave pública en GitHub y usa
+Registra tu clave pública en GitHub, en
+Settings > SSH and GPG keys, y usa
 `git clone git@github.com:JonasGarEsc/Web.git`.
 
 ## Configurar Git
